@@ -1,0 +1,26 @@
+Admin & PHP Info
+
+Frontend : https://demo.workdo.io/advocate-saas/
+Admin
+URL : https://demo.workdo.io/advocate-saas/login
+Super Admin Login : superadmin@example.com / password
+Company Login : company@example.com / password
+Client Login : michael_brown_2@example.com / password
+Team Member Login : linda_davis_2@example.com / password
+
+Requirement
+Php 8.3
+MySQLi
+GD
+cURL
+date. timezone
+BCMath PHP Extension
+allow_url_fopen
+Ctype PHP Extension
+Fileinfo PHP Extension
+JSON PHP Extension
+Mbstring PHP Extension
+OpenSSL PHP Extension
+PDO PHP Extension
+Tokenizer PHP Extension
+XML PHP Extension

@@ -1,0 +1,8 @@
+[13-Mar-2026 01:34:28 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.3.0". You are running 8.2.30. in /home/mcwtop12/public_html/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/mcwtop12/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/mcwtop12/public_html/vendor/autoload.php(22): ComposerAutoloaderInit662e03de4008ef280a2626ad9c6a7c23::getLoader()
+#2 /home/mcwtop12/public_html/public/index.php(14): require('/home/mcwtop12/...')
+#3 /home/mcwtop12/public_html/index.php(21): require_once('/home/mcwtop12/...')
+#4 {main}
+  thrown in /home/mcwtop12/public_html/vendor/composer/platform_check.php on line 26
